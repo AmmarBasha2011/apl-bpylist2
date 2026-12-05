@@ -1,0 +1,20 @@
+{
+  "name": "bpylist2",
+  "package": "bpylist2",
+  "version": "1.0.0",
+  "title": "مكتبة bpylist2 — مكتبة bpylist2 للغة APL للغة APL",
+  "description": "مكتبة bpylist2 للغة APL. كلمات عربية للغة APL تلف حزمة bpylist2.",
+  "entry": "bpylist2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bpylist2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bpylist2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bpylist2"
+}
