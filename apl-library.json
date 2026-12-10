@@ -3,7 +3,7 @@
  "package": "bpylist2",
  "version": "1.0.0",
  "title": "مكتبة bpylist2 للغة APL",
- "description": "مكتبة bpylist2 للغة APL. كلمات عربية للغة APL تلف حزمة bpylist2.",
+ "description": "قراءة أرشيفات NSKeyedArchiver وإنشاؤها بأسماء عربية: البيانات القابلة للتغيير والطوابع الزمنية.",
  "entry": "bpylist2_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
